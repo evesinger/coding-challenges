@@ -1,0 +1,21 @@
+localhost:8080/webhooks/payment/events/evt_123
+
+###
+
+###
+localhost:8080/webhooks/payment/events/
+###
+
+POST localhost:8080/webhooks/payment/events
+Content-Type: application/json
+
+{
+  "event_id": "evt_123",
+  "type": "payment.succeeded",
+  "created_at": "2026-05-09T08:00:00Z",
+  "data": {
+    "user_id": "u1",
+    "amount": 4999,
+    "currency": "EUR"
+  }
+}
